@@ -37,4 +37,12 @@ agents:
     - role: prioritize
       name: fullsend-ai-prioritize
       slug: fullsend-ai-prioritize
-repos: {}
+repos:
+  .fullsend:
+    enabled: false
+  .github:
+    enabled: false
+  demo-agent:
+    enabled: true
+  operator:
+    enabled: true
